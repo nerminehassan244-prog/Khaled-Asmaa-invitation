@@ -1,11 +1,11 @@
 
-<!doctype html>
+<!DOCTYPE html>
 <html lang="en">
 <head>
-<meta charset="utf-8">
-<meta name="viewport" content="width=device-width,initial-scale=1">
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
 <meta name="theme-color" content="#f5e5d7">
-<meta name="description" content="Khaled & Asmaa's engagement celebration. Friday, 1 January 2027 at Hatchet, Sheraton Cairo Airport.">
+<meta name="description" content="Khaled & Asmaa Engagement Invitation">
 <title>Khaled &amp; Asmaa | Engagement Invitation</title>
 
 <link rel="preconnect" href="https://fonts.googleapis.com">
@@ -15,7 +15,6 @@
 <style>
 :root {
   --cream: #f7e8dc;
-  --cream-light: #fff8f0;
   --wine: #680e25;
   --wine-light: #8b2941;
   --gold: #b99a53;
@@ -24,7 +23,9 @@
   --side-width: clamp(58px, 13vw, 155px);
 }
 
-* { box-sizing: border-box; }
+* {
+  box-sizing: border-box;
+}
 
 html {
   scroll-behavior: smooth;
@@ -41,8 +42,13 @@ body {
   overflow-x: clip;
 }
 
-img { max-width: 100%; }
-a { color: inherit; }
+img {
+  max-width: 100%;
+}
+
+a {
+  color: inherit;
+}
 
 /* Falling petals */
 
@@ -78,10 +84,12 @@ a { color: inherit; }
 }
 
 @keyframes fall {
-  to { transform: translate(45px, 110vh) rotate(540deg); }
+  to {
+    transform: translate(45px, 110vh) rotate(540deg);
+  }
 }
 
-/* Sections */
+/* General sections */
 
 section {
   position: relative;
@@ -105,7 +113,7 @@ section {
   overflow: clip;
 }
 
-/* Original floral decorations, proportional scaling */
+/* Original floral decorations */
 
 .paper::before,
 .paper::after {
@@ -119,7 +127,6 @@ section {
   background-size: 100% auto;
   background-position: top center;
   pointer-events: none;
-  opacity: 1;
 }
 
 .paper::before {
@@ -204,7 +211,9 @@ section {
 }
 
 @keyframes bob {
-  50% { transform: translateY(8px); }
+  50% {
+    transform: translateY(8px);
+  }
 }
 
 /* Curtains */
@@ -854,8 +863,10 @@ section {
     <p class="tiny">YOU ARE CORDIALLY INVITED</p>
     <h1>Our Special Day</h1>
     <p>ENGAGEMENT CELEBRATION</p>
+
     <button class="open-btn" id="open" type="button">
-      SCROLL TO OPEN <span>⌄</span>
+      SCROLL TO OPEN
+      <span>⌄</span>
     </button>
   </div>
 
@@ -916,7 +927,7 @@ section {
     <img
       class="qr"
       src="assets/venue-qr.png"
-      alt="QR code for Hatchet Sheraton Cairo Airport on Google Maps"
+      alt="QR code for Hatchet Sheraton Cairo Airport"
     >
 
     <div class="qr-caption">SCAN FOR LOCATION</div>
@@ -931,6 +942,7 @@ section {
     </a>
 
     <a class="pill" href="#rsvp">RSVP</a>
+
   </div>
 </section>
 
@@ -973,7 +985,7 @@ section {
 
     <h2>Attendance</h2>
 
-    <p class="rsvp-intro" style="font-size:22px;font-style:italic;margin:0">
+    <p class="rsvp-intro">
       We would be honoured by your reply
     </p>
 
@@ -986,11 +998,13 @@ section {
         type="text"
         required
         placeholder="Full name"
+        autocomplete="name"
       >
 
       <label class="field">Will you attend?</label>
 
       <div class="choices">
+
         <label class="choice">
           <input
             type="radio"
@@ -1009,6 +1023,7 @@ section {
           >
           Sorry, I can’t make it
         </label>
+
       </div>
 
       <label class="field" for="message">Leave a message</label>
@@ -1025,19 +1040,24 @@ section {
 
     </form>
 
-    <div class="rsvp-status" id="rsvp-status" aria-live="polite"></div>
+    <div
+      class="rsvp-status"
+      id="rsvp-status"
+      aria-live="polite"
+    ></div>
 
     <div class="small">
-      RSVP form preview. Email replies require adding the hosts’ email address to HOST_EMAIL near the bottom of index.html.
+      Thank you for sharing your reply with Khaled &amp; Asmaa.
     </div>
 
     <div class="foot">Khaled &amp; Asmaa</div>
+
   </div>
 </section>
 
 <script>
 
-/* Add the hosts' email address here to enable email-based RSVP. */
+/* Add the hosts' email address here for email-based RSVP */
 const HOST_EMAIL = '';
 
 /* Falling petals */
@@ -1076,7 +1096,7 @@ function openInvitation() {
   }, reduced ? 50 : 900);
 }
 
-/* Clicking anywhere on the cover opens it */
+/* Click anywhere on the cover */
 cover.addEventListener('click', openInvitation);
 
 /* Keyboard support */
@@ -1100,17 +1120,19 @@ document.getElementById('open').addEventListener('click', e => {
 document.getElementById('reply').addEventListener('submit', e => {
   e.preventDefault();
 
-  const n = document.getElementById('guest').value.trim();
+  const guestName = document.getElementById('guest').value.trim();
 
-  const a = document.querySelector(
+  const attendance = document.querySelector(
     'input[name="attend"]:checked'
   )?.value || '';
 
-  const m = document.getElementById('message').value.trim();
+  const message = document.getElementById('message').value.trim();
+
+  const status = document.getElementById('rsvp-status');
 
   if (!HOST_EMAIL) {
-    document.getElementById('rsvp-status').textContent =
-      'RSVP is displayed, but replies are not connected yet. Add the hosts’ email in HOST_EMAIL in index.html to open an email reply.';
+    status.textContent =
+      'Your reply is filled in, but email delivery is not connected yet. Add the hosts’ email address in HOST_EMAIL in index.html.';
     return;
   }
 
@@ -1119,13 +1141,13 @@ document.getElementById('reply').addEventListener('submit', e => {
   );
 
   const body = encodeURIComponent(
-    `Name: ${n}\nAttendance: ${a}\nMessage: ${m}`
+    `Name: ${guestName}\nAttendance: ${attendance}\nMessage: ${message}`
   );
 
   window.location.href =
     `mailto:${HOST_EMAIL}?subject=${subject}&body=${body}`;
 
-  document.getElementById('rsvp-status').textContent =
+  status.textContent =
     'Your email app should open with your reply.';
 });
 
