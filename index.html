@@ -96,7 +96,7 @@ section {
   overflow: hidden;
 }
 
-/* Side floral decorations stay behind the card */
+/* Side floral decorations */
 .paper:before,
 .paper:after {
   content: "";
@@ -366,7 +366,6 @@ section {
   height: 76%;
   object-fit: contain;
   object-position: bottom right;
-  mix-blend-mode: normal;
   filter: drop-shadow(0 8px 10px #4a172315);
   display: block;
   pointer-events: none;
@@ -418,17 +417,22 @@ section {
 }
 
 /* Closing section */
+.closing .invite-card {
+  min-height: 760px;
+}
+
 .closing .closing-grid {
   display: grid;
   grid-template-columns: 1fr;
   position: relative;
-  min-height: 600px;
+  min-height: 680px;
+  width: 100%;
 }
 
 .closing .closing-grid > div {
   position: relative;
   z-index: 2;
-  padding-bottom: 220px;
+  padding-bottom: 300px;
 }
 
 .closing .names {
@@ -441,17 +445,19 @@ section {
   margin-top: 15px;
 }
 
-/* Closing couple image: black outfits */
+/* Enlarged closing couple image */
 .closing .couple {
   position: absolute;
-  right: 0;
-  bottom: 0;
-  width: min(52%, 330px);
-  height: 54%;
+  right: 50%;
+  bottom: -5px;
+  transform: translateX(50%);
+  width: min(76%, 440px);
+  height: 65%;
   object-fit: contain;
-  object-position: bottom right;
-  mix-blend-mode: normal;
+  object-position: bottom center;
   display: block;
+  pointer-events: none;
+  filter: drop-shadow(0 8px 12px #4a17231c);
 }
 
 /* RSVP */
@@ -529,7 +535,6 @@ section {
 @media(max-width: 650px) {
   section { padding: 32px 8px; }
 
-  /* Side flowers stay at the outer edges */
   .paper:before,
   .paper:after {
     width: clamp(24px, 5.5vw, 40px);
@@ -585,17 +590,36 @@ section {
     padding: 11px 23px;
   }
 
-  .closing .invite-card { min-height: 720px; }
+  /* Closing page: larger image on mobile */
+  .closing .invite-card {
+    min-height: 850px;
+    padding: 45px 20px 30px;
+  }
 
-  .closing .closing-grid { min-height: 620px; }
+  .closing .closing-grid {
+    min-height: 760px;
+  }
 
-  .closing .closing-grid > div { padding-bottom: 235px; }
+  .closing .closing-grid > div {
+    padding-bottom: 390px;
+  }
+
+  .closing .names {
+    font-size: clamp(44px, 10vw, 60px);
+  }
+
+  .closing .foot {
+    font-size: 34px;
+  }
 
   .closing .couple {
-    width: min(66%, 285px);
-    height: 250px;
+    width: 94%;
+    max-width: 370px;
+    height: 390px;
+    bottom: -5px;
     right: 50%;
     transform: translateX(50%);
+    object-position: bottom center;
   }
 
   .venue .invite-card,
@@ -607,12 +631,9 @@ section {
   .choices { grid-template-columns: 1fr; }
 
   .cover-center h1 { font-size: 64px; }
-
   .cover-center .tiny { font-size: 11px; }
-
   .cover-center p { font-size: 12px; }
 
-  /* RSVP card grows with its content */
   .rsvp .invite-card {
     min-height: auto;
     height: auto;
@@ -753,7 +774,7 @@ section {
         <div class="date">1 JANUARY 2027</div>
       </div>
 
-      <!-- Casual couple image: original black outfits -->
+      <!-- Larger casual couple image: original black outfits -->
       <img
         class="couple"
         src="assets/khaled-asmaa-casual.webp"
