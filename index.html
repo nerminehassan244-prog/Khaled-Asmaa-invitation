@@ -44,6 +44,8 @@ body {
 img { max-width: 100%; }
 a { color: inherit; }
 
+/* Falling petals */
+
 .petals {
   position: fixed;
   inset: 0;
@@ -93,7 +95,12 @@ section {
 }
 
 .paper {
-  background: linear-gradient(90deg, #f3e2d5 0%, #fff8ef 50%, #f3e2d5 100%);
+  background: linear-gradient(
+    90deg,
+    #f3e2d5 0%,
+    #fff8ef 50%,
+    #f3e2d5 100%
+  );
   overflow: hidden;
   overflow: clip;
 }
@@ -131,7 +138,7 @@ section {
   z-index: 1;
 }
 
-/* Cover */
+/* Interactive cover */
 
 .cover {
   min-height: 100svh;
@@ -143,7 +150,9 @@ section {
 }
 
 .cover::before,
-.cover::after { display: none; }
+.cover::after {
+  display: none;
+}
 
 .cover-center {
   position: relative;
@@ -238,7 +247,9 @@ section {
   pointer-events: none;
 }
 
-.cover.opened { cursor: default; }
+.cover.opened {
+  cursor: default;
+}
 
 .cover:focus-visible {
   outline: 3px solid var(--gold);
@@ -841,7 +852,7 @@ section {
 <section class="cover" id="cover" aria-label="Open the invitation" tabindex="0">
   <div class="cover-center">
     <p class="tiny">YOU ARE CORDIALLY INVITED</p>
-    <h1>Khaled &amp; Asmaa</h1>
+    <h1>Our Special Day</h1>
     <p>ENGAGEMENT CELEBRATION</p>
     <button class="open-btn" id="open" type="button">
       SCROLL TO OPEN <span>⌄</span>
@@ -877,7 +888,7 @@ section {
       <div class="rule"></div>
 
       <div class="date">FRIDAY · 1 JANUARY 2027</div>
-      <div class="time">7:30 PM</div>
+      <div class="time">9:00 PM – 11:00 PM</div>
 
       <a class="pill" href="#venue">Save the date</a>
     </div>
@@ -885,7 +896,7 @@ section {
     <img
       class="couple-float"
       src="assets/khaled-asmaa-couple.png"
-      alt="Illustrated engagement couple in a black suit and embroidered white gown with hijab"
+      alt="Khaled and Asmaa engagement illustration"
     >
 
   </div>
@@ -913,7 +924,7 @@ section {
     <a
       class="maplink"
       target="_blank"
-      rel="noopener"
+      rel="noopener noreferrer"
       href="https://www.google.com/maps/search/?api=1&amp;query=Hatchet+Sheraton+Cairo+Airport+Cairo+Egypt"
     >
       OPEN LOCATION ↗
@@ -962,7 +973,7 @@ section {
 
     <h2>Attendance</h2>
 
-    <p style="font-size:22px;font-style:italic;margin:0">
+    <p class="rsvp-intro" style="font-size:22px;font-style:italic;margin:0">
       We would be honoured by your reply
     </p>
 
@@ -1025,7 +1036,8 @@ section {
 </section>
 
 <script>
-// Add the hosts' email address here to enable email-based RSVP.
+
+/* Add the hosts' email address here to enable email-based RSVP. */
 const HOST_EMAIL = '';
 
 /* Falling petals */
@@ -1033,10 +1045,12 @@ const petals = document.getElementById('petals');
 
 for (let i = 0; i < 34; i++) {
   const p = document.createElement('i');
+
   p.className = 'petal';
   p.style.left = Math.random() * 100 + '%';
   p.style.animationDuration = (9 + Math.random() * 13) + 's';
   p.style.animationDelay = (-Math.random() * 18) + 's';
+
   petals.appendChild(p);
 }
 
@@ -1062,7 +1076,7 @@ function openInvitation() {
   }, reduced ? 50 : 900);
 }
 
-/* Clicking anywhere on the cover opens the invitation */
+/* Clicking anywhere on the cover opens it */
 cover.addEventListener('click', openInvitation);
 
 /* Keyboard support */
@@ -1082,7 +1096,7 @@ document.getElementById('open').addEventListener('click', e => {
   openInvitation();
 });
 
-/* RSVP */
+/* RSVP form */
 document.getElementById('reply').addEventListener('submit', e => {
   e.preventDefault();
 
@@ -1114,6 +1128,7 @@ document.getElementById('reply').addEventListener('submit', e => {
   document.getElementById('rsvp-status').textContent =
     'Your email app should open with your reply.';
 });
+
 </script>
 
 </body>
