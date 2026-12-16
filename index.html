@@ -5,14 +5,11 @@
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <meta name="theme-color" content="#f5e5d7">
-
 <meta name="description" content="Khaled & Asmaa's engagement celebration. Friday, 1 January 2027 at Hatchet, Sheraton Cairo Airport.">
-
 <title>Khaled &amp; Asmaa | Engagement Invitation</title>
 
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-
 <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,400;0,500;0,600;0,700;1,400;1,500&family=Great+Vibes&display=swap" rel="stylesheet">
 
 <style>
@@ -26,9 +23,7 @@
   --rose: #a84a61;
 }
 
-* {
-  box-sizing: border-box;
-}
+* { box-sizing: border-box; }
 
 html {
   scroll-behavior: smooth;
@@ -43,12 +38,9 @@ body {
   overflow-x: hidden;
 }
 
-a {
-  color: inherit;
-}
+a { color: inherit; }
 
 /* Falling petals */
-
 .petals {
   position: fixed;
   inset: 0;
@@ -81,13 +73,10 @@ a {
 }
 
 @keyframes fall {
-  to {
-    transform: translate(50px, 110vh) rotate(540deg);
-  }
+  to { transform: translate(50px, 110vh) rotate(540deg); }
 }
 
 /* General sections */
-
 section {
   position: relative;
   min-height: 100svh;
@@ -107,6 +96,7 @@ section {
   overflow: hidden;
 }
 
+/* Side floral decorations */
 .paper:before,
 .paper:after {
   content: "";
@@ -114,7 +104,7 @@ section {
   z-index: 0;
   top: 0;
   bottom: 0;
-  width: clamp(58px, 17vw, 170px);
+  width: clamp(42px, 7vw, 105px);
   background-size: auto 100%;
   background-position: center top;
   background-repeat: repeat-y;
@@ -133,7 +123,6 @@ section {
 }
 
 /* Opening cover */
-
 .cover {
   padding: 0;
   min-height: 100svh;
@@ -190,13 +179,10 @@ section {
 }
 
 @keyframes bob {
-  50% {
-    transform: translateY(8px);
-  }
+  50% { transform: translateY(8px); }
 }
 
 /* Curtains */
-
 .curtains {
   position: absolute;
   inset: 0;
@@ -228,7 +214,6 @@ section {
 }
 
 /* Main invitation */
-
 .invite-wrap {
   z-index: 1;
   width: min(850px, 100%);
@@ -246,7 +231,7 @@ section {
   padding: 58px 34px 46px;
   text-align: center;
   position: relative;
-  background: rgba(255, 248, 239, .91);
+  background: #fff8ef;
   border: 1px solid #c4a45f;
   outline: 5px double rgba(185, 154, 81, .5);
   outline-offset: 7px;
@@ -266,7 +251,6 @@ section {
 }
 
 /* Decorative seal */
-
 .seal {
   width: 72px;
   height: 72px;
@@ -283,7 +267,6 @@ section {
 }
 
 /* Monogram */
-
 .monogram {
   font: 400 clamp(66px, 12vw, 108px)/1 'Great Vibes', cursive;
   color: var(--wine);
@@ -297,7 +280,6 @@ section {
 }
 
 /* Names */
-
 .names {
   font-family: 'Cormorant Garamond', Georgia, serif;
   font-size: clamp(48px, 8vw, 76px);
@@ -311,7 +293,6 @@ section {
 }
 
 /* Date and time */
-
 .date {
   font-size: clamp(18px, 3vw, 24px);
   letter-spacing: .06em;
@@ -324,7 +305,6 @@ section {
 }
 
 /* Divider */
-
 .rule {
   width: 140px;
   height: 1px;
@@ -345,7 +325,6 @@ section {
 }
 
 /* Buttons */
-
 .pill {
   display: inline-block;
   margin-top: 24px;
@@ -368,7 +347,6 @@ section {
 }
 
 /* Couple artwork */
-
 .invite-card.with-couple {
   width: min(650px, 88vw);
   margin-right: clamp(90px, 15vw, 165px);
@@ -395,7 +373,6 @@ section {
 }
 
 /* Venue */
-
 .venue h2 {
   font-size: clamp(34px, 7vw, 56px);
   font-weight: 400;
@@ -441,7 +418,6 @@ section {
 }
 
 /* Closing section */
-
 .closing .closing-grid {
   display: grid;
   grid-template-columns: 1fr;
@@ -478,7 +454,6 @@ section {
 }
 
 /* RSVP */
-
 .rsvp h2 {
   font-size: clamp(38px, 7vw, 58px);
   font-weight: 400;
@@ -526,9 +501,7 @@ section {
   cursor: pointer;
 }
 
-.choice input {
-  margin-right: 7px;
-}
+.choice input { margin-right: 7px; }
 
 .rsvp button {
   width: 100%;
@@ -552,16 +525,13 @@ section {
 }
 
 /* Mobile responsive */
-
 @media(max-width: 650px) {
+  section { padding: 32px 8px; }
 
-  section {
-    padding: 32px 8px;
-  }
-
+  /* Side flowers stay at the outer edges */
   .paper:before,
   .paper:after {
-    width: clamp(42px, 12vw, 78px);
+    width: clamp(24px, 5.5vw, 40px);
     background-size: auto 100%;
     opacity: .98;
   }
@@ -575,6 +545,7 @@ section {
     width: 90vw;
     min-height: calc(100svh - 70px);
     padding: 46px 20px 32px;
+    background: #fff8ef;
   }
 
   .invite-card.with-couple {
@@ -599,35 +570,25 @@ section {
     object-position: bottom center;
   }
 
-  .seal {
-    margin-top: -60px;
-  }
+  .seal { margin-top: -60px; }
 
   .date {
     font-size: clamp(17px, 4.5vw, 21px);
     margin-top: 12px;
   }
 
-  .time {
-    font-size: 16px;
-  }
+  .time { font-size: 16px; }
 
   .pill {
     margin-top: 16px;
     padding: 11px 23px;
   }
 
-  .closing .invite-card {
-    min-height: 720px;
-  }
+  .closing .invite-card { min-height: 720px; }
 
-  .closing .closing-grid {
-    min-height: 620px;
-  }
+  .closing .closing-grid { min-height: 620px; }
 
-  .closing .closing-grid > div {
-    padding-bottom: 235px;
-  }
+  .closing .closing-grid > div { padding-bottom: 235px; }
 
   .closing .couple {
     width: min(66%, 285px);
@@ -642,25 +603,36 @@ section {
     padding: 46px 20px;
   }
 
-  .choices {
-    grid-template-columns: 1fr;
+  .choices { grid-template-columns: 1fr; }
+
+  .cover-center h1 { font-size: 64px; }
+
+  .cover-center .tiny { font-size: 11px; }
+
+  .cover-center p { font-size: 12px; }
+
+  /* RSVP card grows with its content */
+  .rsvp .invite-card {
+    min-height: auto;
+    height: auto;
+    padding-bottom: 42px;
+    background: #fff8ef;
   }
 
-  .cover-center h1 {
-    font-size: 64px;
-  }
-
-  .cover-center .tiny {
-    font-size: 11px;
-  }
-
-  .cover-center p {
-    font-size: 12px;
+  .rsvp .small,
+  .rsvp .foot,
+  .rsvp .rsvp-status {
+    display: block;
+    width: 100%;
+    max-width: 100%;
+    white-space: normal;
+    overflow-wrap: break-word;
+    line-height: 1.8;
+    text-align: center;
   }
 }
 
 /* Reduced motion accessibility */
-
 @media(prefers-reduced-motion: reduce) {
   *,
   *::before,
@@ -679,14 +651,10 @@ section {
 
 <!-- COVER -->
 <section class="cover" id="cover" aria-label="Invitation cover">
-
   <div class="cover-center">
     <p class="tiny">YOU ARE CORDIALLY INVITED</p>
-
     <h1>Our Special Day</h1>
-
     <p>ENGAGEMENT CELEBRATION</p>
-
     <button class="open-btn" type="button">
       TAP ANYWHERE TO OPEN
       <span>⌄</span>
@@ -697,29 +665,20 @@ section {
     <span></span>
     <span></span>
   </div>
-
 </section>
 
 <!-- MAIN INVITATION -->
 <section class="paper" id="invitation">
-
   <div class="invite-wrap">
-
     <div class="invite-card with-couple">
-
       <div class="seal">✿</div>
 
       <div class="monogram">
         K <small style="font-size:.45em">&amp;</small> A
       </div>
 
-      <div class="eyebrow">
-        You are invited to join our
-      </div>
-
-      <div class="eyebrow">
-        Engagement celebration
-      </div>
+      <div class="eyebrow">You are invited to join our</div>
+      <div class="eyebrow">Engagement celebration</div>
 
       <div class="names">
         Khaled<br>
@@ -728,19 +687,10 @@ section {
       </div>
 
       <div class="rule"></div>
+      <div class="date">FRIDAY · 1 JANUARY 2027</div>
+      <div class="time">9:00 PM – 11:00 PM</div>
 
-      <div class="date">
-        FRIDAY · 1 JANUARY 2027
-      </div>
-
-      <div class="time">
-        9:00 PM – 11:00 PM
-      </div>
-
-      <a class="pill" href="#venue">
-        Save the date
-      </a>
-
+      <a class="pill" href="#venue">Save the date</a>
     </div>
 
     <img
@@ -748,24 +698,15 @@ section {
       src="assets/khaled-asmaa-couple.png"
       alt="Illustrated engagement couple in a black suit and embroidered white gown with hijab"
     >
-
   </div>
-
 </section>
 
 <!-- VENUE -->
 <section class="paper venue" id="venue">
-
   <div class="invite-card">
+    <div class="eyebrow">✦ &nbsp; Venue details &nbsp; ✦</div>
 
-    <div class="eyebrow">
-      ✦ &nbsp; Venue details &nbsp; ✦
-    </div>
-
-    <h2 class="venue-name">
-      HATCHET
-    </h2>
-
+    <h2 class="venue-name">HATCHET</h2>
     <p>SHERATON, CAIRO AIRPORT</p>
     <p>CAIRO, EGYPT</p>
 
@@ -775,39 +716,25 @@ section {
       alt="QR code for Hatchet Sheraton Cairo Airport on Google Maps"
     >
 
-    <div class="qr-caption">
-      SCAN FOR LOCATION
-    </div>
+    <div class="qr-caption">SCAN FOR LOCATION</div>
 
     <a
       class="maplink"
       target="_blank"
       rel="noopener"
       href="https://www.google.com/maps/search/?api=1&query=Hatchet+Sheraton+Cairo+Airport+Cairo+Egypt"
-    >
-      OPEN LOCATION ↗
-    </a>
+    >OPEN LOCATION ↗</a>
 
-    <a class="pill" href="#rsvp">
-      RSVP
-    </a>
-
+    <a class="pill" href="#rsvp">RSVP</a>
   </div>
-
 </section>
 
 <!-- CLOSING -->
 <section class="paper closing">
-
   <div class="invite-card">
-
     <div class="closing-grid">
-
       <div>
-
-        <div class="eyebrow">
-          We can’t wait to
-        </div>
+        <div class="eyebrow">We can’t wait to</div>
 
         <div class="names">
           celebrate<br>
@@ -821,10 +748,7 @@ section {
           Khaled &amp; Asmaa
         </div>
 
-        <div class="date">
-          1 JANUARY 2027
-        </div>
-
+        <div class="date">1 JANUARY 2027</div>
       </div>
 
       <img
@@ -832,18 +756,13 @@ section {
         src="assets/khaled-asmaa-couple.png"
         alt="Khaled and Asmaa illustration"
       >
-
     </div>
-
   </div>
-
 </section>
 
 <!-- RSVP -->
 <section class="paper rsvp" id="rsvp">
-
   <div class="invite-card">
-
     <h2>Attendance</h2>
 
     <p style="font-size:22px;font-style:italic;margin:0">
@@ -851,10 +770,7 @@ section {
     </p>
 
     <form id="reply">
-
-      <label class="field" for="guest">
-        Your name
-      </label>
+      <label class="field" for="guest">Your name</label>
 
       <input
         id="guest"
@@ -863,12 +779,9 @@ section {
         placeholder="Full name"
       >
 
-      <label class="field">
-        Will you attend?
-      </label>
+      <label class="field">Will you attend?</label>
 
       <div class="choices">
-
         <label class="choice">
           <input
             type="radio"
@@ -887,12 +800,9 @@ section {
           >
           Sorry, I can’t make it
         </label>
-
       </div>
 
-      <label class="field" for="message">
-        Leave a message
-      </label>
+      <label class="field" for="message">Leave a message</label>
 
       <textarea
         id="message"
@@ -900,10 +810,7 @@ section {
         placeholder="Your wishes for the couple..."
       ></textarea>
 
-      <button class="pill" type="submit">
-        Send my reply
-      </button>
-
+      <button class="pill" type="submit">Send my reply</button>
     </form>
 
     <div
@@ -917,16 +824,11 @@ section {
       to HOST_EMAIL near the bottom of index.html.
     </div>
 
-    <div class="foot">
-      Khaled &amp; Asmaa
-    </div>
-
+    <div class="foot">Khaled &amp; Asmaa</div>
   </div>
-
 </section>
 
 <script>
-
 /* Email address for RSVP */
 const HOST_EMAIL = '';
 
@@ -934,93 +836,64 @@ const HOST_EMAIL = '';
 const petals = document.getElementById('petals');
 
 for (let i = 0; i < 34; i++) {
-
   const p = document.createElement('i');
-
   p.className = 'petal';
-
   p.style.left = Math.random() * 100 + '%';
-
-  p.style.animationDuration =
-    (9 + Math.random() * 13) + 's';
-
-  p.style.animationDelay =
-    (-Math.random() * 18) + 's';
-
+  p.style.animationDuration = (9 + Math.random() * 13) + 's';
+  p.style.animationDelay = (-Math.random() * 18) + 's';
   petals.appendChild(p);
 }
 
 /* Open invitation by clicking anywhere on the cover */
 const cover = document.getElementById('cover');
-
 let invitationOpened = false;
 
 cover.addEventListener('click', () => {
-
   if (invitationOpened) return;
 
   invitationOpened = true;
-
   cover.classList.add('opened');
 
   setTimeout(() => {
-
-    document
-      .getElementById('invitation')
-      .scrollIntoView({
-        behavior: 'smooth',
-        block: 'start'
-      });
-
+    document.getElementById('invitation').scrollIntoView({
+      behavior: 'smooth',
+      block: 'start'
+    });
   }, 950);
-
 });
 
 /* RSVP form */
-document
-  .getElementById('reply')
-  .addEventListener('submit', e => {
+document.getElementById('reply').addEventListener('submit', e => {
+  e.preventDefault();
 
-    e.preventDefault();
+  const name = document.getElementById('guest').value.trim();
 
-    const name =
-      document.getElementById('guest').value.trim();
+  const attendance =
+    document.querySelector('input[name="attend"]:checked')?.value || '';
 
-    const attendance =
-      document.querySelector(
-        'input[name="attend"]:checked'
-      )?.value || '';
+  const message = document.getElementById('message').value.trim();
+  const status = document.getElementById('rsvp-status');
 
-    const message =
-      document.getElementById('message').value.trim();
-
-    const status =
-      document.getElementById('rsvp-status');
-
-    if (!HOST_EMAIL) {
-
-      status.textContent =
-        'RSVP is displayed, but replies are not connected yet. Add the hosts’ email in HOST_EMAIL to enable email replies.';
-
-      return;
-    }
-
-    const subject = encodeURIComponent(
-      'RSVP - Khaled & Asmaa Engagement'
-    );
-
-    const body = encodeURIComponent(
-      `Name: ${name}\nAttendance: ${attendance}\nMessage: ${message}`
-    );
-
-    window.location.href =
-      `mailto:${HOST_EMAIL}?subject=${subject}&body=${body}`;
-
+  if (!HOST_EMAIL) {
     status.textContent =
-      'Your email app should open with your reply.';
+      'RSVP is displayed, but replies are not connected yet. Add the hosts’ email in HOST_EMAIL to enable email replies.';
+    return;
+  }
 
-  });
+  const subject = encodeURIComponent(
+    'RSVP - Khaled & Asmaa Engagement'
+  );
 
+  const body = encodeURIComponent(
+    `Name: ${name}\nAttendance: ${attendance}\nMessage: ${message}`
+  );
+
+  window.location.href =
+    `mailto:${HOST_EMAIL}?subject=${subject}&body=${body}`;
+
+  status.textContent =
+    'Your email app should open with your reply.';
+});
 </script>
 
 </body>
