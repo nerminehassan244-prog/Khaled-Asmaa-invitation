@@ -24,6 +24,34 @@ section{position:relative;min-height:100svh;display:grid;place-items:center;padd
 .rsvp h2{font-size:clamp(38px,7vw,58px);font-weight:400;margin:0 0 10px}.rsvp form{max-width:620px;margin:20px auto 0;text-align:left}.rsvp label.field{display:block;color:#9b7a35;letter-spacing:.2em;text-transform:uppercase;margin:20px 0 8px}.rsvp input[type=text],.rsvp textarea{width:100%;padding:14px 15px;border:1px solid #c9a9a1;background:#fff9f2;color:var(--ink);font:italic 20px 'Cormorant Garamond',serif;outline-color:var(--gold)}.choices{display:grid;grid-template-columns:1fr 1fr;gap:12px}.choice{border:1px solid #c9a9a1;padding:15px;text-align:center;background:#fff9f2;font-size:19px;cursor:pointer}.choice input{margin-right:7px}.rsvp button{width:100%;border:0;cursor:pointer;font-family:'Cormorant Garamond',serif}.small{font-size:14px;opacity:.8;margin-top:18px;line-height:1.45}.rsvp-status{font-size:16px;margin-top:12px;color:var(--wine);min-height:1.2em}
 @media(max-width:650px){section{padding:45px 12px}.paper:before,.paper:after{width:clamp(42px,13vw,78px);opacity:.96}.invite-wrap{min-height:calc(100svh - 80px)}.invite-card{width:83vw;min-height:590px;padding:38px 20px}.invite-card.with-couple{width:78vw;margin-right:15%;padding:34px 17px}.couple-float{width:46%;height:62%;max-height:none;right:-1%;bottom:0}.invite-card.with-couple .names{font-size:clamp(39px,9vw,57px)}.seal{margin-top:-58px}.closing-grid{grid-template-columns:1fr}.closing .couple{max-height:48svh;width:min(300px,72vw);margin:auto}.choices{grid-template-columns:1fr}.cover-center h1{font-size:64px}}
 @media(prefers-reduced-motion:reduce){*,*::before,*::after{scroll-behavior:auto!important;animation:none!important;transition:none!important}}
+
+/* Layout corrections */
+.paper:before,
+.paper:after {
+  background-size: cover !important;
+  background-position: center center !important;
+  background-repeat: no-repeat !important;
+}
+
+.couple-float {
+  right: calc(50% - 305px);
+  bottom: 2%;
+  width: min(34%, 280px);
+  height: 78%;
+  max-height: 560px;
+  object-fit: contain;
+  object-position: bottom center;
+}
+
+@media (max-width: 650px) {
+  .couple-float {
+    right: 18%;
+    bottom: 3%;
+    width: 40%;
+    height: 48%;
+    max-height: 360px;
+  }
+}
 </style></head>
 <body>
 <div class="petals" id="petals" aria-hidden="true"></div>
