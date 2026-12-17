@@ -10,7 +10,7 @@
 
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-<link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,400;0,500;0,600;0,700;1,400;1,500&family=Great+Vibes&display=swap" rel="stylesheet">
+<link href="https://fonts.googleapis.com/css2?family=Bodoni+Moda:ital,opsz,wght@1,6..96,400..700&family=Cormorant+Garamond:ital,wght@0,400;0,500;0,600;0,700;1,400;1,500&family=Great+Vibes&display=swap" rel="stylesheet">
 
 <style>
 :root {
@@ -290,32 +290,33 @@ section {
   z-index: 2;
 }
 
-/* Monogram */
+/* Monogram: matching invitation lettering */
 .monogram {
-  font-family: 'Cormorant Garamond', Georgia, serif;
+  font-family: 'Bodoni Moda', Georgia, serif;
   font-size: clamp(66px, 12vw, 108px);
   font-weight: 500;
   font-style: italic;
   line-height: 1;
-  letter-spacing: 2px;
+  letter-spacing: 1px;
   color: var(--wine);
   margin: 4px 0 12px;
 }
 
+/* Supporting text */
 .eyebrow {
   letter-spacing: .19em;
   text-transform: uppercase;
   font-size: clamp(12px, 2vw, 16px);
 }
 
-/* Names */
+/* Names: elegant, distinctive and readable */
 .names {
-  font-family: 'Cormorant Garamond', Georgia, serif;
+  font-family: 'Bodoni Moda', Georgia, serif;
   font-size: clamp(48px, 8vw, 76px);
   font-weight: 500;
   font-style: italic;
-  line-height: 1.05;
-  letter-spacing: 1px;
+  line-height: 1.12;
+  letter-spacing: .01em;
   color: var(--wine);
   margin: 15px 0;
   text-transform: none;
@@ -471,7 +472,6 @@ section {
   letter-spacing: .2em;
 }
 
-/* Price: number on the left, currency on the right */
 .minimum-charge strong {
   display: flex;
   flex-direction: row;
@@ -491,7 +491,7 @@ section {
   letter-spacing: .06em;
 }
 
-/* CLOSING SECTION: TEXT ABOVE IMAGE */
+/* Closing section: text above image */
 .closing .invite-card {
   width: min(720px, 90vw);
   min-height: 0;
@@ -524,7 +524,7 @@ section {
 
 .closing .names {
   font-size: clamp(58px, 8vw, 88px);
-  line-height: 1.05;
+  line-height: 1.12;
   margin: 18px 0;
 }
 
