@@ -35,7 +35,25 @@ body {
   background: var(--cream);
   color: var(--ink);
   font-family: 'Cormorant Garamond', Georgia, serif;
+  font-weight: 500;
   overflow-x: hidden;
+}
+
+/* Clear, elegant typography throughout the invitation */
+.eyebrow, .date, .time, .venue p, .qr-caption, .maplink,
+.open-btn, .pill, .rsvp label, .choice, .small, .rsvp-status {
+  font-family: 'Cormorant Garamond', Georgia, serif;
+  font-weight: 600;
+}
+
+.eyebrow {
+  letter-spacing: .12em;
+  font-size: clamp(15px, 2vw, 18px);
+}
+
+.venue p {
+  font-size: clamp(21px, 3vw, 27px);
+  line-height: 1.25;
 }
 
 a { color: inherit; }
@@ -417,6 +435,44 @@ section {
   margin: 12px;
 }
 
+/* Minimum charge highlight */
+.minimum-charge {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  gap: 2px;
+  width: min(310px, 82%);
+  margin: 18px auto 4px;
+  padding: 12px 20px 14px;
+  background: #f4e5d8;
+  border: 1.5px solid var(--gold);
+  outline: 1px solid rgba(185,154,83,.35);
+  outline-offset: 4px;
+  border-radius: 4px;
+  color: var(--wine);
+  text-align: center;
+}
+
+.minimum-charge .charge-label {
+  font-size: 14px;
+  font-weight: 700;
+  letter-spacing: .2em;
+}
+
+.minimum-charge strong {
+  font-family: 'Cormorant Garamond', Georgia, serif;
+  font-size: clamp(34px, 6vw, 43px);
+  line-height: 1.05;
+  font-weight: 700;
+}
+
+.minimum-charge .charge-note {
+  font-size: 16px;
+  font-weight: 600;
+  letter-spacing: .06em;
+}
+
 /* Closing section */
 .closing .closing-grid {
   display: grid;
@@ -445,8 +501,8 @@ section {
   position: absolute;
   right: 0;
   bottom: 0;
-  width: min(78%, 480px);
-  height: 76%;
+  width: min(52%, 330px);
+  height: 54%;
   object-fit: contain;
   object-position: bottom right;
   mix-blend-mode: normal;
@@ -591,8 +647,8 @@ section {
   .closing .closing-grid > div { padding-bottom: 235px; }
 
   .closing .couple {
-    width: min(90%, 390px);
-    height: 350px;
+    width: min(66%, 285px);
+    height: 250px;
     right: 50%;
     transform: translateX(50%);
   }
@@ -604,6 +660,15 @@ section {
   }
 
   .choices { grid-template-columns: 1fr; }
+
+  .minimum-charge {
+    margin-top: 15px;
+    padding: 10px 16px 12px;
+  }
+
+  .minimum-charge .charge-label { font-size: 13px; }
+  .minimum-charge strong { font-size: 36px; }
+  .minimum-charge .charge-note { font-size: 15px; }
 
   .cover-center h1 { font-size: 64px; }
 
@@ -642,40 +707,6 @@ section {
     transition: none !important;
   }
 }
-
-
-/* FINAL ADJUSTMENT: slightly larger text above the closing-page image */
-.closing .eyebrow {
-  font-size: 18px;
-  font-weight: 600;
-  color: #680e25;
-}
-
-.closing .names {
-  font-size: clamp(49px, 7.5vw, 78px);
-  line-height: 1.12;
-  color: #680e25;
-}
-
-.closing .foot {
-  font-size: 42px;
-  line-height: 1.25;
-  color: #680e25;
-}
-
-.closing .date {
-  font-size: 21px;
-  font-weight: 600;
-  color: #680e25;
-}
-
-@media (max-width: 650px) {
-  .closing .eyebrow { font-size: 17px; }
-  .closing .names { font-size: 49px; }
-  .closing .foot { font-size: 38px; }
-  .closing .date { font-size: 18px; }
-}
-
 </style>
 </head>
 
@@ -711,7 +742,7 @@ section {
         K <small style="font-size:.45em">&amp;</small> A
       </div>
 
-      <div class="eyebrow">You are invited to join our</div>
+      <div class="eyebrow">A warm invitation to join our</div>
       <div class="eyebrow">Engagement celebration</div>
 
       <div class="names">
@@ -729,8 +760,8 @@ section {
 
     <img
       class="couple-float"
-      src="assets/khaled-asmaa-formal.webp"
-      alt="Khaled in a black formal suit and Asmaa in an ivory embroidered engagement dress and hijab"
+      src="assets/khaled-asmaa-couple.png"
+      alt="Illustrated engagement couple in a black suit and embroidered white gown with hijab"
     >
   </div>
 </section>
@@ -743,6 +774,12 @@ section {
     <h2 class="venue-name">HATCHET</h2>
     <p>SHERATON, CAIRO AIRPORT</p>
     <p>CAIRO, EGYPT</p>
+
+    <div class="minimum-charge">
+      <span class="charge-label">MINIMUM CHARGE</span>
+      <strong>EGP 500</strong>
+      <span class="charge-note">Per person</span>
+    </div>
 
     <img
       class="qr"
@@ -787,8 +824,8 @@ section {
 
       <img
         class="couple"
-        src="assets/khaled-asmaa-casual.webp"
-        alt="Khaled and Asmaa in coordinated black outfits"
+        src="assets/khaled-asmaa-couple.png"
+        alt="Khaled and Asmaa illustration"
       >
     </div>
   </div>
