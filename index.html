@@ -10,7 +10,7 @@
 
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-<link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,400;0,500;0,600;0,700;1,400;1,500&family=Great+Vibes&display=swap" rel="stylesheet">
+<link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,400;0,500;0,600;0,700;1,400;1,500;1,600&family=Great+Vibes&family=Libre+Baskerville:wght@400;700&display=swap" rel="stylesheet">
 
 <style>
 :root {
@@ -23,9 +23,7 @@
   --rose: #a84a61;
 }
 
-* {
-  box-sizing: border-box;
-}
+* { box-sizing: border-box; }
 
 html {
   scroll-behavior: smooth;
@@ -40,9 +38,7 @@ body {
   overflow-x: hidden;
 }
 
-a {
-  color: inherit;
-}
+a { color: inherit; }
 
 .eyebrow,
 .date,
@@ -93,9 +89,7 @@ a {
 }
 
 @keyframes fall {
-  to {
-    transform: translate(50px, 110vh) rotate(540deg);
-  }
+  to { transform: translate(50px, 110vh) rotate(540deg); }
 }
 
 /* General sections */
@@ -154,9 +148,7 @@ section {
 }
 
 .cover:before,
-.cover:after {
-  display: none;
-}
+.cover:after { display: none; }
 
 .cover-center {
   position: relative;
@@ -201,9 +193,7 @@ section {
 }
 
 @keyframes bob {
-  50% {
-    transform: translateY(8px);
-  }
+  50% { transform: translateY(8px); }
 }
 
 /* Curtains */
@@ -308,7 +298,7 @@ section {
   font-size: clamp(12px, 2vw, 16px);
 }
 
-/* Names */
+/* Names: same original font throughout */
 .names {
   font-family: 'Cormorant Garamond', Georgia, serif;
   font-size: clamp(48px, 8vw, 76px);
@@ -321,16 +311,24 @@ section {
   text-transform: none;
 }
 
-/* Date and time */
+/* Clear date numerals */
 .date {
-  font-size: clamp(18px, 3vw, 24px);
-  letter-spacing: .06em;
+  font-family: 'Libre Baskerville', Georgia, serif;
+  font-size: clamp(15px, 2.4vw, 19px);
+  font-weight: 700;
+  font-variant-numeric: lining-nums;
+  font-feature-settings: "lnum" 1;
+  letter-spacing: .015em;
+  line-height: 1.6;
   margin: 17px 0 3px;
+  color: var(--wine);
 }
 
 .time {
-  font-size: 18px;
-  letter-spacing: .16em;
+  font-family: 'Libre Baskerville', Georgia, serif;
+  font-size: 14px;
+  font-weight: 400;
+  letter-spacing: .04em;
 }
 
 /* Divider */
@@ -471,7 +469,6 @@ section {
   letter-spacing: .2em;
 }
 
-/* Price: number on the left, currency on the right */
 .minimum-charge strong {
   display: flex;
   flex-direction: row;
@@ -479,9 +476,9 @@ section {
   justify-content: center;
   gap: 10px;
   direction: ltr;
-  font-family: 'Cormorant Garamond', Georgia, serif;
-  font-size: clamp(34px, 6vw, 43px);
-  line-height: 1.05;
+  font-family: 'Libre Baskerville', Georgia, serif;
+  font-size: clamp(30px, 5vw, 38px);
+  line-height: 1.3;
   font-weight: 700;
 }
 
@@ -491,7 +488,7 @@ section {
   letter-spacing: .06em;
 }
 
-/* CLOSING SECTION: TEXT ABOVE IMAGE */
+/* Closing section */
 .closing .invite-card {
   width: min(720px, 90vw);
   min-height: 0;
@@ -522,9 +519,15 @@ section {
   letter-spacing: .16em;
 }
 
+/* Closing names use EXACT same font as first invitation */
 .closing .names {
+  font-family: 'Cormorant Garamond', Georgia, serif;
   font-size: clamp(58px, 8vw, 88px);
+  font-weight: 500;
+  font-style: italic;
   line-height: 1.05;
+  letter-spacing: 1px;
+  color: var(--wine);
   margin: 18px 0;
 }
 
@@ -539,11 +542,11 @@ section {
 }
 
 .closing .date {
-  font-size: clamp(22px, 3vw, 28px);
+  font-size: clamp(17px, 2.5vw, 20px);
   margin-top: 18px;
 }
 
-/* Large closing image below the text */
+/* Large closing image below the names */
 .closing .couple {
   position: relative;
   display: block;
@@ -608,9 +611,7 @@ section {
   cursor: pointer;
 }
 
-.choice input {
-  margin-right: 7px;
-}
+.choice input { margin-right: 7px; }
 
 .rsvp button {
   width: 100%;
@@ -635,9 +636,7 @@ section {
 
 /* Mobile responsive */
 @media(max-width: 650px) {
-  section {
-    padding: 32px 8px;
-  }
+  section { padding: 32px 8px; }
 
   .paper:before,
   .paper:after {
@@ -680,25 +679,23 @@ section {
     object-position: bottom center;
   }
 
-  .seal {
-    margin-top: -60px;
-  }
+  .seal { margin-top: -60px; }
 
   .date {
-    font-size: clamp(17px, 4.5vw, 21px);
+    font-size: clamp(14px, 3.5vw, 17px);
+    letter-spacing: 0;
     margin-top: 12px;
+    white-space: nowrap;
   }
 
-  .time {
-    font-size: 16px;
-  }
+  .time { font-size: 13px; }
 
   .pill {
     margin-top: 16px;
     padding: 11px 23px;
   }
 
-  /* Closing page mobile layout */
+  /* Closing page mobile */
   .closing .invite-card {
     width: 90vw;
     min-height: 0;
@@ -719,7 +716,12 @@ section {
   }
 
   .closing .names {
+    font-family: 'Cormorant Garamond', Georgia, serif;
     font-size: clamp(52px, 13vw, 68px);
+    font-weight: 500;
+    font-style: italic;
+    line-height: 1.05;
+    letter-spacing: 1px;
     margin: 14px 0;
   }
 
@@ -728,7 +730,7 @@ section {
   }
 
   .closing .date {
-    font-size: 23px;
+    font-size: 17px;
   }
 
   .closing .couple {
@@ -746,39 +748,20 @@ section {
     padding: 46px 20px;
   }
 
-  .choices {
-    grid-template-columns: 1fr;
-  }
+  .choices { grid-template-columns: 1fr; }
 
   .minimum-charge {
     margin-top: 15px;
     padding: 10px 16px 12px;
   }
 
-  .minimum-charge .charge-label {
-    font-size: 13px;
-  }
+  .minimum-charge .charge-label { font-size: 13px; }
+  .minimum-charge strong { font-size: 29px; gap: 9px; }
+  .minimum-charge .charge-note { font-size: 15px; }
 
-  .minimum-charge strong {
-    font-size: 36px;
-    gap: 9px;
-  }
-
-  .minimum-charge .charge-note {
-    font-size: 15px;
-  }
-
-  .cover-center h1 {
-    font-size: 64px;
-  }
-
-  .cover-center .tiny {
-    font-size: 11px;
-  }
-
-  .cover-center p {
-    font-size: 12px;
-  }
+  .cover-center h1 { font-size: 64px; }
+  .cover-center .tiny { font-size: 11px; }
+  .cover-center p { font-size: 12px; }
 
   .rsvp .invite-card {
     min-height: auto;
@@ -915,15 +898,15 @@ section {
         <div class="eyebrow">We can’t wait to</div>
 
         <div class="names">
-          celebrate<br>
-          with you
+          Khaled<br>
+          and<br>
+          Asmaa
         </div>
 
         <div class="rule"></div>
 
         <div class="foot">
-          with love,<br>
-          Khaled &amp; Asmaa
+          with love
         </div>
 
         <div class="date">1 JANUARY 2027</div>
