@@ -40,7 +40,6 @@ body {
 
 a { color: inherit; }
 
-/* Refined supporting typography */
 .eyebrow,
 .date,
 .time,
@@ -283,7 +282,7 @@ section {
   z-index: 2;
 }
 
-/* Monogram: same italic font as the names */
+/* Monogram */
 .monogram {
   font-family: 'Cormorant Garamond', Georgia, serif;
   font-size: clamp(66px, 12vw, 108px);
@@ -482,13 +481,13 @@ section {
   display: grid;
   grid-template-columns: 1fr;
   position: relative;
-  min-height: 680px;
+  min-height: 760px;
 }
 
 .closing .closing-grid > div {
   position: relative;
   z-index: 2;
-  padding-bottom: 270px;
+  padding-bottom: 320px;
 }
 
 .closing .names {
@@ -501,17 +500,19 @@ section {
   margin-top: 15px;
 }
 
-/* Enlarged closing-page couple image */
+/* Larger and clearer closing-page couple image */
 .closing .couple {
   position: absolute;
-  right: 0;
+  right: 50%;
   bottom: 0;
-  width: min(66%, 430px);
-  height: 68%;
+  transform: translateX(50%);
+  width: min(88%, 520px);
+  height: 440px;
   object-fit: contain;
-  object-position: bottom right;
+  object-position: bottom center;
   mix-blend-mode: normal;
   display: block;
+  filter: none;
 }
 
 /* RSVP */
@@ -644,18 +645,27 @@ section {
     padding: 11px 23px;
   }
 
-  /* Extra room for the enlarged closing image */
-  .closing .invite-card { min-height: 780px; }
+  /* More space for the enlarged closing image */
+  .closing .invite-card {
+    min-height: 900px;
+  }
 
-  .closing .closing-grid { min-height: 700px; }
+  .closing .closing-grid {
+    min-height: 820px;
+  }
 
-  .closing .closing-grid > div { padding-bottom: 330px; }
+  .closing .closing-grid > div {
+    padding-bottom: 410px;
+  }
 
   .closing .couple {
-    width: min(82%, 350px);
-    height: 320px;
+    width: min(96%, 420px);
+    height: 390px;
     right: 50%;
+    bottom: 0;
     transform: translateX(50%);
+    object-fit: contain;
+    object-position: bottom center;
   }
 
   .venue .invite-card,
