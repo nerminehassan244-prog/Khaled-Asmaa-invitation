@@ -35,28 +35,27 @@ body {
   background: var(--cream);
   color: var(--ink);
   font-family: 'Cormorant Garamond', Georgia, serif;
-  font-weight: 500;
   overflow-x: hidden;
 }
 
-/* Clear, elegant typography throughout the invitation */
-.eyebrow, .date, .time, .venue p, .qr-caption, .maplink,
-.open-btn, .pill, .rsvp label, .choice, .small, .rsvp-status {
+a { color: inherit; }
+
+/* Refined, readable supporting typography */
+.eyebrow,
+.date,
+.time,
+.venue p,
+.qr-caption,
+.maplink,
+.open-btn,
+.pill,
+.rsvp label,
+.choice,
+.small,
+.rsvp-status {
   font-family: 'Cormorant Garamond', Georgia, serif;
   font-weight: 600;
 }
-
-.eyebrow {
-  letter-spacing: .12em;
-  font-size: clamp(15px, 2vw, 18px);
-}
-
-.venue p {
-  font-size: clamp(21px, 3vw, 27px);
-  line-height: 1.25;
-}
-
-a { color: inherit; }
 
 /* Falling petals */
 .petals {
@@ -284,9 +283,14 @@ section {
   z-index: 2;
 }
 
-/* Monogram */
+/* Monogram: same elegant italic font as the names */
 .monogram {
-  font: 400 clamp(66px, 12vw, 108px)/1 'Great Vibes', cursive;
+  font-family: 'Cormorant Garamond', Georgia, serif;
+  font-size: clamp(66px, 12vw, 108px);
+  font-weight: 500;
+  font-style: italic;
+  line-height: 1;
+  letter-spacing: 2px;
   color: var(--wine);
   margin: 4px 0 12px;
 }
@@ -584,7 +588,6 @@ section {
 @media(max-width: 650px) {
   section { padding: 32px 8px; }
 
-  /* Side flowers stay at the outer edges */
   .paper:before,
   .paper:after {
     width: clamp(24px, 5.5vw, 40px);
@@ -676,7 +679,6 @@ section {
 
   .cover-center p { font-size: 12px; }
 
-  /* RSVP card grows with its content */
   .rsvp .invite-card {
     min-height: auto;
     height: auto;
@@ -760,8 +762,8 @@ section {
 
     <img
       class="couple-float"
-      src="assets/khaled-asmaa-couple.png"
-      alt="Illustrated engagement couple in a black suit and embroidered white gown with hijab"
+      src="assets/khaled-asmaa-formal.webp"
+      alt="Khaled in a black formal suit and Asmaa in an ivory embroidered engagement dress and hijab"
     >
   </div>
 </section>
@@ -824,8 +826,8 @@ section {
 
       <img
         class="couple"
-        src="assets/khaled-asmaa-couple.png"
-        alt="Khaled and Asmaa illustration"
+        src="assets/khaled-asmaa-casual.webp"
+        alt="Khaled and Asmaa in coordinated black outfits"
       >
     </div>
   </div>
