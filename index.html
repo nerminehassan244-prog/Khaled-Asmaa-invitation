@@ -10,7 +10,7 @@
 
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-<link href="https://fonts.googleapis.com/css2?family=Bodoni+Moda:ital,opsz,wght@1,6..96,500;1,6..96,600&family=Lora:wght@500;600;700&family=Cormorant+Garamond:ital,wght@0,400;0,500;0,600;0,700;1,400;1,500&family=Great+Vibes&display=swap" rel="stylesheet">
+<link href="https://fonts.googleapis.com/css2?family=Bodoni+Moda:ital,opsz,wght@1,6..96,400..700&family=Cormorant+Garamond:ital,wght@0,400;0,500;0,600;0,700;1,400;1,500&family=Great+Vibes&display=swap" rel="stylesheet">
 
 <style>
 :root {
@@ -23,7 +23,9 @@
   --rose: #a84a61;
 }
 
-* { box-sizing: border-box; }
+* {
+  box-sizing: border-box;
+}
 
 html {
   scroll-behavior: smooth;
@@ -38,7 +40,9 @@ body {
   overflow-x: hidden;
 }
 
-a { color: inherit; }
+a {
+  color: inherit;
+}
 
 .eyebrow,
 .date,
@@ -89,7 +93,9 @@ a { color: inherit; }
 }
 
 @keyframes fall {
-  to { transform: translate(50px, 110vh) rotate(540deg); }
+  to {
+    transform: translate(50px, 110vh) rotate(540deg);
+  }
 }
 
 /* General sections */
@@ -148,7 +154,9 @@ section {
 }
 
 .cover:before,
-.cover:after { display: none; }
+.cover:after {
+  display: none;
+}
 
 .cover-center {
   position: relative;
@@ -193,7 +201,9 @@ section {
 }
 
 @keyframes bob {
-  50% { transform: translateY(8px); }
+  50% {
+    transform: translateY(8px);
+  }
 }
 
 /* Curtains */
@@ -280,11 +290,11 @@ section {
   z-index: 2;
 }
 
-/* Monogram */
+/* Monogram: matching invitation lettering */
 .monogram {
   font-family: 'Bodoni Moda', Georgia, serif;
   font-size: clamp(66px, 12vw, 108px);
-  font-weight: 600;
+  font-weight: 500;
   font-style: italic;
   line-height: 1;
   letter-spacing: 1px;
@@ -299,36 +309,29 @@ section {
   font-size: clamp(12px, 2vw, 16px);
 }
 
-/* Names: reference-inspired clear italic serif */
+/* Names: elegant, distinctive and readable */
 .names {
   font-family: 'Bodoni Moda', Georgia, serif;
   font-size: clamp(48px, 8vw, 76px);
-  font-weight: 600;
+  font-weight: 500;
   font-style: italic;
   line-height: 1.12;
-  letter-spacing: 0;
+  letter-spacing: .01em;
   color: var(--wine);
   margin: 15px 0;
   text-transform: none;
 }
 
-/* Date: clear, readable numerals */
+/* Date and time */
 .date {
-  font-family: 'Lora', Georgia, serif;
-  font-size: clamp(17px, 2.7vw, 22px);
-  font-weight: 600;
-  font-variant-numeric: lining-nums;
-  font-feature-settings: "lnum" 1;
-  letter-spacing: .025em;
-  line-height: 1.5;
+  font-size: clamp(18px, 3vw, 24px);
+  letter-spacing: .06em;
   margin: 17px 0 3px;
 }
 
 .time {
-  font-family: 'Lora', Georgia, serif;
-  font-size: 16px;
-  font-weight: 500;
-  letter-spacing: .07em;
+  font-size: 18px;
+  letter-spacing: .16em;
 }
 
 /* Divider */
@@ -476,9 +479,9 @@ section {
   justify-content: center;
   gap: 10px;
   direction: ltr;
-  font-family: 'Lora', Georgia, serif;
+  font-family: 'Cormorant Garamond', Georgia, serif;
   font-size: clamp(34px, 6vw, 43px);
-  line-height: 1.2;
+  line-height: 1.05;
   font-weight: 700;
 }
 
@@ -488,11 +491,11 @@ section {
   letter-spacing: .06em;
 }
 
-/* Closing section: names styled like the reference */
+/* Closing section: text above image */
 .closing .invite-card {
   width: min(720px, 90vw);
   min-height: 0;
-  padding: 48px 30px 25px;
+  padding: 55px 30px 25px;
 }
 
 .closing .closing-grid {
@@ -500,7 +503,7 @@ section {
   flex-direction: column;
   align-items: center;
   justify-content: flex-start;
-  gap: 16px;
+  gap: 18px;
   position: relative;
   min-height: 0;
   width: 100%;
@@ -514,20 +517,19 @@ section {
   text-align: center;
 }
 
-/* Closing title */
-.closing .closing-title {
-  font-family: 'Bodoni Moda', Georgia, serif;
-  font-size: clamp(52px, 8vw, 78px);
-  font-weight: 600;
-  font-style: italic;
-  line-height: 1.12;
-  letter-spacing: 0;
-  color: var(--wine);
-  margin: 12px 0 18px;
+.closing .eyebrow {
+  font-size: clamp(19px, 3vw, 25px);
+  letter-spacing: .16em;
 }
 
-.closing .closing-title span {
-  display: block;
+.closing .names {
+  font-size: clamp(58px, 8vw, 88px);
+  line-height: 1.12;
+  margin: 18px 0;
+}
+
+.closing .rule {
+  margin: 22px auto;
 }
 
 .closing .foot {
@@ -537,11 +539,11 @@ section {
 }
 
 .closing .date {
-  font-size: clamp(18px, 2.8vw, 22px);
+  font-size: clamp(22px, 3vw, 28px);
   margin-top: 18px;
 }
 
-/* Large closing image below the names */
+/* Large closing image below the text */
 .closing .couple {
   position: relative;
   display: block;
@@ -606,7 +608,9 @@ section {
   cursor: pointer;
 }
 
-.choice input { margin-right: 7px; }
+.choice input {
+  margin-right: 7px;
+}
 
 .rsvp button {
   width: 100%;
@@ -631,7 +635,9 @@ section {
 
 /* Mobile responsive */
 @media(max-width: 650px) {
-  section { padding: 32px 8px; }
+  section {
+    padding: 32px 8px;
+  }
 
   .paper:before,
   .paper:after {
@@ -674,16 +680,18 @@ section {
     object-position: bottom center;
   }
 
-  .seal { margin-top: -60px; }
-
-  .date {
-    font-size: clamp(16px, 4vw, 19px);
-    letter-spacing: .01em;
-    margin-top: 12px;
-    white-space: nowrap;
+  .seal {
+    margin-top: -60px;
   }
 
-  .time { font-size: 15px; }
+  .date {
+    font-size: clamp(17px, 4.5vw, 21px);
+    margin-top: 12px;
+  }
+
+  .time {
+    font-size: 16px;
+  }
 
   .pill {
     margin-top: 16px;
@@ -694,30 +702,33 @@ section {
   .closing .invite-card {
     width: 90vw;
     min-height: 0;
-    padding: 40px 18px 20px;
+    padding: 45px 18px 20px;
   }
 
   .closing .closing-grid {
     min-height: 0;
-    gap: 12px;
+    gap: 14px;
   }
 
   .closing .closing-grid > div {
     padding-bottom: 0;
   }
 
-  .closing .closing-title {
-    font-size: clamp(48px, 12vw, 66px);
-    line-height: 1.13;
-    margin: 12px 0 16px;
+  .closing .eyebrow {
+    font-size: 19px;
+  }
+
+  .closing .names {
+    font-size: clamp(52px, 13vw, 68px);
+    margin: 14px 0;
   }
 
   .closing .foot {
-    font-size: 38px;
+    font-size: 40px;
   }
 
   .closing .date {
-    font-size: 19px;
+    font-size: 23px;
   }
 
   .closing .couple {
@@ -735,20 +746,39 @@ section {
     padding: 46px 20px;
   }
 
-  .choices { grid-template-columns: 1fr; }
+  .choices {
+    grid-template-columns: 1fr;
+  }
 
   .minimum-charge {
     margin-top: 15px;
     padding: 10px 16px 12px;
   }
 
-  .minimum-charge .charge-label { font-size: 13px; }
-  .minimum-charge strong { font-size: 34px; gap: 9px; }
-  .minimum-charge .charge-note { font-size: 15px; }
+  .minimum-charge .charge-label {
+    font-size: 13px;
+  }
 
-  .cover-center h1 { font-size: 64px; }
-  .cover-center .tiny { font-size: 11px; }
-  .cover-center p { font-size: 12px; }
+  .minimum-charge strong {
+    font-size: 36px;
+    gap: 9px;
+  }
+
+  .minimum-charge .charge-note {
+    font-size: 15px;
+  }
+
+  .cover-center h1 {
+    font-size: 64px;
+  }
+
+  .cover-center .tiny {
+    font-size: 11px;
+  }
+
+  .cover-center p {
+    font-size: 12px;
+  }
 
   .rsvp .invite-card {
     min-height: auto;
@@ -882,16 +912,18 @@ section {
     <div class="closing-grid">
 
       <div>
-        <div class="closing-title">
-          <span>Khaled</span>
-          <span>and</span>
-          <span>Asmaa</span>
+        <div class="eyebrow">We can’t wait to</div>
+
+        <div class="names">
+          celebrate<br>
+          with you
         </div>
 
         <div class="rule"></div>
 
         <div class="foot">
-          with love
+          with love,<br>
+          Khaled &amp; Asmaa
         </div>
 
         <div class="date">1 JANUARY 2027</div>
