@@ -23,7 +23,9 @@
   --rose: #a84a61;
 }
 
-* { box-sizing: border-box; }
+* {
+  box-sizing: border-box;
+}
 
 html {
   scroll-behavior: smooth;
@@ -38,7 +40,9 @@ body {
   overflow-x: hidden;
 }
 
-a { color: inherit; }
+a {
+  color: inherit;
+}
 
 .eyebrow,
 .date,
@@ -89,7 +93,9 @@ a { color: inherit; }
 }
 
 @keyframes fall {
-  to { transform: translate(50px, 110vh) rotate(540deg); }
+  to {
+    transform: translate(50px, 110vh) rotate(540deg);
+  }
 }
 
 /* General sections */
@@ -112,7 +118,7 @@ section {
   overflow: hidden;
 }
 
-/* Side floral decorations */
+/* Floral decorations */
 .paper:before,
 .paper:after {
   content: "";
@@ -195,7 +201,9 @@ section {
 }
 
 @keyframes bob {
-  50% { transform: translateY(8px); }
+  50% {
+    transform: translateY(8px);
+  }
 }
 
 /* Curtains */
@@ -476,42 +484,72 @@ section {
   letter-spacing: .06em;
 }
 
-/* Closing section */
+/* CLOSING SECTION: TEXT ABOVE IMAGE */
+.closing .invite-card {
+  width: min(720px, 90vw);
+  min-height: 0;
+  padding: 55px 30px 25px;
+}
+
 .closing .closing-grid {
-  display: grid;
-  grid-template-columns: 1fr;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: flex-start;
+  gap: 18px;
   position: relative;
-  min-height: 760px;
+  min-height: 0;
+  width: 100%;
 }
 
 .closing .closing-grid > div {
   position: relative;
   z-index: 2;
-  padding-bottom: 320px;
+  padding-bottom: 0;
+  width: 100%;
+  text-align: center;
+}
+
+.closing .eyebrow {
+  font-size: clamp(19px, 3vw, 25px);
+  letter-spacing: .16em;
 }
 
 .closing .names {
-  font-size: clamp(44px, 7vw, 72px);
+  font-size: clamp(58px, 8vw, 88px);
+  line-height: 1.05;
+  margin: 18px 0;
+}
+
+.closing .rule {
+  margin: 22px auto;
 }
 
 .closing .foot {
-  font: 38px 'Great Vibes', cursive;
+  font: clamp(38px, 5vw, 48px) 'Great Vibes', cursive;
   color: var(--wine);
   margin-top: 15px;
 }
 
-/* Larger and clearer closing-page couple image */
+.closing .date {
+  font-size: clamp(22px, 3vw, 28px);
+  margin-top: 18px;
+}
+
+/* Large closing image below the text */
 .closing .couple {
-  position: absolute;
-  right: 50%;
-  bottom: 0;
-  transform: translateX(50%);
-  width: min(88%, 520px);
-  height: 440px;
-  object-fit: contain;
-  object-position: bottom center;
-  mix-blend-mode: normal;
+  position: relative;
   display: block;
+  width: min(100%, 560px);
+  height: 500px;
+  max-width: 100%;
+  object-fit: contain;
+  object-position: center bottom;
+  margin: 0 auto;
+  right: auto;
+  bottom: auto;
+  transform: none;
+  mix-blend-mode: normal;
   filter: none;
 }
 
@@ -563,7 +601,9 @@ section {
   cursor: pointer;
 }
 
-.choice input { margin-right: 7px; }
+.choice input {
+  margin-right: 7px;
+}
 
 .rsvp button {
   width: 100%;
@@ -588,7 +628,9 @@ section {
 
 /* Mobile responsive */
 @media(max-width: 650px) {
-  section { padding: 32px 8px; }
+  section {
+    padding: 32px 8px;
+  }
 
   .paper:before,
   .paper:after {
@@ -631,41 +673,64 @@ section {
     object-position: bottom center;
   }
 
-  .seal { margin-top: -60px; }
+  .seal {
+    margin-top: -60px;
+  }
 
   .date {
     font-size: clamp(17px, 4.5vw, 21px);
     margin-top: 12px;
   }
 
-  .time { font-size: 16px; }
+  .time {
+    font-size: 16px;
+  }
 
   .pill {
     margin-top: 16px;
     padding: 11px 23px;
   }
 
-  /* More space for the enlarged closing image */
+  /* Closing page mobile layout */
   .closing .invite-card {
-    min-height: 900px;
+    width: 90vw;
+    min-height: 0;
+    padding: 45px 18px 20px;
   }
 
   .closing .closing-grid {
-    min-height: 820px;
+    min-height: 0;
+    gap: 14px;
   }
 
   .closing .closing-grid > div {
-    padding-bottom: 410px;
+    padding-bottom: 0;
+  }
+
+  .closing .eyebrow {
+    font-size: 19px;
+  }
+
+  .closing .names {
+    font-size: clamp(52px, 13vw, 68px);
+    margin: 14px 0;
+  }
+
+  .closing .foot {
+    font-size: 40px;
+  }
+
+  .closing .date {
+    font-size: 23px;
   }
 
   .closing .couple {
-    width: min(96%, 420px);
+    width: 100%;
     height: 390px;
-    right: 50%;
-    bottom: 0;
-    transform: translateX(50%);
+    max-width: 420px;
     object-fit: contain;
-    object-position: bottom center;
+    object-position: center bottom;
+    margin-top: 8px;
   }
 
   .venue .invite-card,
@@ -674,20 +739,38 @@ section {
     padding: 46px 20px;
   }
 
-  .choices { grid-template-columns: 1fr; }
+  .choices {
+    grid-template-columns: 1fr;
+  }
 
   .minimum-charge {
     margin-top: 15px;
     padding: 10px 16px 12px;
   }
 
-  .minimum-charge .charge-label { font-size: 13px; }
-  .minimum-charge strong { font-size: 36px; }
-  .minimum-charge .charge-note { font-size: 15px; }
+  .minimum-charge .charge-label {
+    font-size: 13px;
+  }
 
-  .cover-center h1 { font-size: 64px; }
-  .cover-center .tiny { font-size: 11px; }
-  .cover-center p { font-size: 12px; }
+  .minimum-charge strong {
+    font-size: 36px;
+  }
+
+  .minimum-charge .charge-note {
+    font-size: 15px;
+  }
+
+  .cover-center h1 {
+    font-size: 64px;
+  }
+
+  .cover-center .tiny {
+    font-size: 11px;
+  }
+
+  .cover-center p {
+    font-size: 12px;
+  }
 
   .rsvp .invite-card {
     min-height: auto;
@@ -816,6 +899,7 @@ section {
 <section class="paper closing">
   <div class="invite-card">
     <div class="closing-grid">
+
       <div>
         <div class="eyebrow">We can’t wait to</div>
 
@@ -839,6 +923,7 @@ section {
         src="assets/khaled-asmaa-casual.webp"
         alt="Khaled and Asmaa in coordinated black outfits"
       >
+
     </div>
   </div>
 </section>
