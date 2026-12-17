@@ -40,7 +40,7 @@ body {
 
 a { color: inherit; }
 
-/* Refined, readable supporting typography */
+/* Refined supporting typography */
 .eyebrow,
 .date,
 .time,
@@ -283,7 +283,7 @@ section {
   z-index: 2;
 }
 
-/* Monogram: same elegant italic font as the names */
+/* Monogram: same italic font as the names */
 .monogram {
   font-family: 'Cormorant Garamond', Georgia, serif;
   font-size: clamp(66px, 12vw, 108px);
@@ -368,7 +368,7 @@ section {
   transform: translateY(-2px);
 }
 
-/* Couple artwork */
+/* Main invitation couple image */
 .invite-card.with-couple {
   width: min(650px, 88vw);
   margin-right: clamp(90px, 15vw, 165px);
@@ -439,7 +439,7 @@ section {
   margin: 12px;
 }
 
-/* Minimum charge highlight */
+/* Minimum charge */
 .minimum-charge {
   display: flex;
   flex-direction: column;
@@ -482,13 +482,13 @@ section {
   display: grid;
   grid-template-columns: 1fr;
   position: relative;
-  min-height: 600px;
+  min-height: 680px;
 }
 
 .closing .closing-grid > div {
   position: relative;
   z-index: 2;
-  padding-bottom: 220px;
+  padding-bottom: 270px;
 }
 
 .closing .names {
@@ -501,12 +501,13 @@ section {
   margin-top: 15px;
 }
 
+/* Enlarged closing-page couple image */
 .closing .couple {
   position: absolute;
   right: 0;
   bottom: 0;
-  width: min(52%, 330px);
-  height: 54%;
+  width: min(66%, 430px);
+  height: 68%;
   object-fit: contain;
   object-position: bottom right;
   mix-blend-mode: normal;
@@ -643,15 +644,16 @@ section {
     padding: 11px 23px;
   }
 
-  .closing .invite-card { min-height: 720px; }
+  /* Extra room for the enlarged closing image */
+  .closing .invite-card { min-height: 780px; }
 
-  .closing .closing-grid { min-height: 620px; }
+  .closing .closing-grid { min-height: 700px; }
 
-  .closing .closing-grid > div { padding-bottom: 235px; }
+  .closing .closing-grid > div { padding-bottom: 330px; }
 
   .closing .couple {
-    width: min(66%, 285px);
-    height: 250px;
+    width: min(82%, 350px);
+    height: 320px;
     right: 50%;
     transform: translateX(50%);
   }
@@ -674,9 +676,7 @@ section {
   .minimum-charge .charge-note { font-size: 15px; }
 
   .cover-center h1 { font-size: 64px; }
-
   .cover-center .tiny { font-size: 11px; }
-
   .cover-center p { font-size: 12px; }
 
   .rsvp .invite-card {
